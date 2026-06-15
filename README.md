@@ -36,7 +36,7 @@ ACCESS_TOKEN_EXPIRE_MINUTES=60
 SQLITE_PATH=./auth.db 
 ```
 
-2. Создайте `.env` в папке `auth_service/`, заполните `TELEGRAM_BOT_TOKEN` и `OPENROUTER_API_KEY`, шаблон:
+2. Создайте `.env` в папке `bot_service/`, заполните `TELEGRAM_BOT_TOKEN` и `OPENROUTER_API_KEY`, шаблон:
 
 ```
 APP_NAME=bot-service
