@@ -1,0 +1,20 @@
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+class Settings(BaseSettings):
+    """Класс конфигурации приложения, загружающий настройки из переменных окружения."""
+    app_name: str
+    env: str
+    telegram_bot_token: str
+    jwt_secret: str
+    jwt_alg: str
+    redis_url: str
+    rabbitmq_url: str
+    openrouter_api_key: str
+    openrouter_base_url: str
+    openrouter_model: str
+    openrouter_site_url: str
+    openrouter_app_name: str
+
+    model_config = SettingsConfigDict(env_file=".env")
+
+settings = Settings()
